@@ -1,0 +1,62 @@
+# === Node & React ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# === Build outputs ===
+build/
+dist/
+.cache/
+.temp/
+.DS_Store
+
+# === Editor junk ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Environment files ===
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# === Logs ===
+*.log
+logs/
+debug.log
+
+# === Coverage & testing ===
+coverage/
+jest-html-reporters-*.html
+test-results/
+
+# === OS-specific ===
+Thumbs.db
+.DS_Store
+Icon?
+
+# === Optional: if you use Docker ===
+docker-compose.override.yml
+*.pid
+*.seed
+
+# === Optional: if you use VSCode or JetBrains ===
+.history/
+.idea/
+*.iml
+
+# === Three.js specific ===
+# Large assets (if you don't want to commit them)
+# Uncomment if you want to keep GLB/FBX local-only
+# public/assets/*.glb
+# public/assets/*.fbx
+
+# === Misc ===
+*.zip
+*.tar.gz
